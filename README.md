@@ -7,7 +7,7 @@ Sou um entusiasta de tecnologia e atualmente estou em transição de carreira pa
 
 - 🎓 Graduando em Desenvolvimento Full Stack pela **Afya**.
 - 👨‍💻 Aluno do curso **DevClub**, focado em projetos práticos e desafios reais.
-- 🔭 Atualmente focado em dominar o **JavaScript** e aprimorar minhas habilidades no ecossistema Web.
+- 🔭 Atualmente focado em dominar o **JavaScript, Node e React** e aprimorar minhas habilidades no ecossistema Web.
 - ⚡ Curiosidade: Adoro temas relacionados a tecnologia, games e inteligência artificial! 🎮
 
 
